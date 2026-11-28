@@ -10,6 +10,7 @@ import {
   PowerPlatformIcon,
   SharePointIcon,
 } from './powerPlatformIcons'
+import { MicrosoftSqlServerIcon } from './microsoftSqlIcon'
 
 export type IconComponent = ComponentType<{
   size?: number | string
@@ -35,6 +36,7 @@ export const CUSTOM_ICONS: Record<string, IconComponent> = {
   PowerPages: PowerPagesIcon,
   PowerPlatform: PowerPlatformIcon,
   SharePoint: SharePointIcon,
+  MicrosoftSqlServer: MicrosoftSqlServerIcon,
 }
 
 /**
@@ -54,6 +56,7 @@ export const ICON_COLORS: Record<string, string> = {
   PowerPages: '#5B2AB5',
   PowerPlatform: '#1A7F7C',
   SharePoint: '#038387',
+  MicrosoftSqlServer: '#CC2927',
 
   // Languages
   SiPython: '#3776AB',
@@ -166,7 +169,6 @@ export const ICON_COLORS: Record<string, string> = {
   SiFirebase: '#FFCA28',
   SiSupabase: '#3FCF8E',
   SiPrisma: '#2D3748',
-  SiMicrosoftsqlserver: '#CC2927',
   SiOracle: '#F80000',
   SiSqlalchemy: '#D71F00',
 
@@ -245,6 +247,7 @@ export const POPULAR_ICONS: IconCatalogEntry[] = [
   { name: 'SiMlflow', label: 'MLflow', color: '#0194E2' },
   // Databases / infrastructure
   { name: 'SiPostgresql', label: 'PostgreSQL', color: '#4169E1' },
+  { name: 'MicrosoftSqlServer', label: 'Microsoft SQL Server', color: '#CC2927' },
   { name: 'SiMongodb', label: 'MongoDB', color: '#47A248' },
   { name: 'SiMysql', label: 'MySQL', color: '#4479A1' },
   { name: 'SiRedis', label: 'Redis', color: '#FF4438' },

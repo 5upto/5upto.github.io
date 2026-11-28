@@ -21,6 +21,7 @@ const labelToIcon: Record<string, string> = {
   Dask: 'SiDask', Polars: 'SiPolars', 'Scikit-learn': 'SiScikitlearn', OpenCV: 'SiOpencv',
   Plotly: 'SiPlotly', tqdm: 'SiTqdm', SciPy: 'SiScipy', MLflow: 'SiMlflow', LangChain: 'SiLangchain',
   PostgreSQL: 'SiPostgresql', MySQL: 'SiMysql', MongoDB: 'SiMongodb', SQLite: 'SiSqlite', Firebase: 'SiFirebase',
+  'Microsoft SQL Server': 'MicrosoftSqlServer', 'SQL Server': 'MicrosoftSqlServer', MSSQL: 'MicrosoftSqlServer',
   'Power Platform': 'PowerPlatform', 'Power Apps': 'PowerApps', 'Power Automate': 'PowerAutomate',
   'Power Pages': 'PowerPages', 'Power BI': 'PowerBI', Dataverse: 'Dataverse', 'AI Builder': 'AIBuilder',
   SharePoint: 'SharePoint',
